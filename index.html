@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>كاف | KAF Production & Photography</title>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;800&family=Sora:wght@300;500;800&display=swap" rel="stylesheet">
+<style>
+:root{--d:#07191D;--t:#0C2E35;--r:#144A52;--c:#5BA3AD;--i:#EAF5F6;--m:#A9C5C9}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--d);color:var(--i);font:300 16px/1.9 Alexandria,Tahoma,sans-serif;overflow-x:hidden}
+[lang=en] body{font-family:Sora,Alexandria,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}:focus-visible{outline:2px solid var(--i);outline-offset:3px}
+h1,h2{font-weight:800;line-height:1.3}h2{font-size:clamp(2.2rem,8vw,6rem);margin-bottom:28px}p{color:var(--m);max-width:56ch}
+#load{position:fixed;inset:0;z-index:40;background:var(--d);display:grid;place-items:center;animation:up .8s 1s forwards cubic-bezier(.8,0,.2,1)}#load img{width:90px;animation:pulse 1s infinite alternate}
+@keyframes up{to{transform:translateY(-100%);visibility:hidden}}@keyframes pulse{to{opacity:.3}}
+header{position:fixed;top:12px;inset-inline:3vw;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;border:1px solid transparent;transition:.4s}
+header.s{background:#0C2E35e6;border-color:var(--r);backdrop-filter:blur(12px);top:6px}
+.logo{width:44px;display:block}
+nav{display:flex;gap:22px;font-size:.9rem}nav a{position:relative}nav a:after{content:"";position:absolute;bottom:-2px;inset-inline:0;height:2px;background:var(--c);transform:scaleX(0);transition:.35s}nav a.on:after,nav a:hover:after{transform:scaleX(1)}
+.tools{display:flex;gap:14px;align-items:center}#menu{display:none;font-size:1.6rem}
+.btn{display:inline-block;padding:11px 24px;border:1px solid var(--c);font-weight:500;transition:transform .2s,background .3s}.btn:hover{background:var(--r)}.fill{background:var(--c);color:var(--d)}.fill:hover{color:var(--i)}
+.hero{min-height:100vh;position:relative;display:flex;align-items:flex-end;padding:120px 6vw 90px;overflow:hidden;isolation:isolate}
+.bg{position:absolute;inset:-5% 0;z-index:-3}.bg>*{width:100%;height:100%;object-fit:cover;animation:zoom 18s infinite alternate ease-in-out}@keyframes zoom{to{transform:scale(1.15) translateX(2%)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(0deg,var(--d) 8%,#07191d99 55%,#0C2E35aa)}
+.hero:after{content:"";position:absolute;width:60vw;height:160%;top:-30%;left:-60vw;z-index:-1;background:linear-gradient(90deg,transparent,#5BA3AD22,transparent);transform:rotate(18deg);animation:beam 9s infinite}@keyframes beam{to{left:130vw}}
+.frame{position:absolute;inset:92px 3vw 30px;border:1px solid #5BA3AD55;pointer-events:none;animation:in 1.6s 1s both}@keyframes in{from{opacity:0;transform:scale(1.08)}}
+h1{font-size:clamp(3.2rem,13vw,10rem);margin-bottom:16px}h1 span{display:block;overflow:hidden}h1 b{display:block;animation:rise 1s 1.3s both cubic-bezier(.2,.8,.2,1)}h1 span+span{color:var(--c);margin-inline-start:8vw}h1 span+span b{animation-delay:1.5s}@keyframes rise{from{transform:translateY(110%)}}
+.scroll{position:absolute;bottom:30px;inset-inline-end:6vw;width:1px;height:60px;background:var(--c);animation:drop 1.8s infinite}@keyframes drop{from{transform:scaleY(0);transform-origin:top}60%{transform:scaleY(1);transform-origin:top}to{transform:scaleY(0);transform-origin:bottom}}
+section{padding:110px 6vw;position:relative}.alt{background:radial-gradient(circle at 80% 0,#144A5299,transparent 55%),var(--t)}
+.num{display:block;font-size:4rem;font-weight:800;color:transparent;-webkit-text-stroke:1px var(--c);line-height:1.2}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px}.about>div{border-top:1px solid var(--r);padding-top:24px}.about>div+div{margin-top:110px}.about p{font-size:1.2rem}
+.svc{display:grid;grid-template-columns:90px 1fr 1fr 40px;gap:20px;align-items:center;padding:28px 0;border-bottom:1px solid var(--r);transition:.4s}.svc:hover{background:linear-gradient(90deg,transparent,#144A5277,transparent);padding-inline:20px}.svc h3{font-size:clamp(1.2rem,3vw,2rem);font-weight:500}.svc .num{font-size:2.4rem}.svc svg{width:32px;fill:none;stroke:var(--c);stroke-width:1.5;transition:.4s}.svc:hover svg{transform:rotate(-12deg) scale(1.3)}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.tile{position:relative;overflow:hidden;grid-column:span 5;aspect-ratio:4/3;text-align:start;background:var(--r)}.tile:first-child{grid-column:span 7;grid-row:span 2;aspect-ratio:auto}
+.wide .tile{grid-column:span 4;margin-top:60px}.wide .tile:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:21/9;margin:0}.wide .tile:nth-child(2){grid-column:span 8;margin:0}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}.tile:hover img{transform:scale(1.09)}
+.tile span{position:absolute;inset:auto 0 0;padding:40px 18px 14px;background:linear-gradient(transparent,#07191dee);font-weight:500}.tile small{display:block;color:var(--c)}
+.tile i{position:absolute;top:16px;inset-inline-start:16px;width:52px;height:52px;border-radius:50%;border:1px solid var(--i);display:grid;place-items:center;font-style:normal;transition:.3s}.tile:hover i{background:var(--c);transform:scale(1.15)}
+dialog{margin:auto;width:min(1000px,94vw);background:var(--d);color:var(--i);border:1px solid var(--c);padding:12px}dialog::backdrop{background:#000d}dialog iframe{width:100%;aspect-ratio:16/9;border:0}dialog img{width:100%;max-height:80vh;object-fit:contain}
+#contact h2{font-size:clamp(2.8rem,11vw,9rem)}.links{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+footer{padding:30px 6vw;border-top:1px solid var(--r);color:var(--m)}
+.js .rv{opacity:0;transform:translateY(50px);transition:1s cubic-bezier(.2,.8,.2,1)}.js .rv.in{opacity:1;transform:none}
+#cur{position:fixed;width:28px;height:28px;border:1px solid var(--c);border-radius:50%;pointer-events:none;z-index:30;translate:-50% -50%;left:-50px}
+@media(max-width:860px){#menu{display:block}header .btn,#cur{display:none}
+nav{position:fixed;inset:0;height:100vh;flex-direction:column;justify-content:center;align-items:center;background:var(--d);font-size:1.8rem;clip-path:circle(0 at 50% 0);visibility:hidden;transition:.6s}.open nav{clip-path:circle(150% at 50% 0);visibility:visible}header.s{backdrop-filter:none}.tools{position:relative;z-index:2}
+.about{grid-template-columns:1fr}.about>div+div{margin:0}.svc{grid-template-columns:60px 1fr 32px}.svc p{grid-column:2}.tile,.tile:first-child,.wide .tile,.wide .tile:nth-child(2){grid-column:1/-1;grid-row:auto;aspect-ratio:4/3;margin:0}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}#cur{display:none}}
+</style></head><body>
+<div id="load"><img src="logo.png" alt="KAF"></div><div id="cur"></div>
+<header><a href="#home"><img class="logo" src="logo.png" alt="KAF"></a><nav></nav><div class="tools"><button id="lang"></button><a class="btn" data-wa data-t="wa"></a><button id="menu" aria-label="Menu" aria-expanded="false">☰</button></div></header>
+<main>
+<section class="hero" id="home"><div class="bg"></div><div class="frame"></div><div><h1><span><b data-t="h1"></b></span><span><b data-t="h2"></b></span></h1><p data-t="lead"></p><div class="links"><a class="btn fill" data-wa data-t="book"></a><a class="btn" href="#events" data-t="work"></a></div></div><i class="scroll"></i></section>
+<section id="about"><h2 class="rv" data-t="about"></h2><div class="about"><div class="rv"><span class="num">01</span><p data-t="intro"></p></div><div class="rv"><span class="num">02</span><p data-t="mission"></p></div></div></section>
+<section class="alt" id="services"><h2 class="rv" data-t="services"></h2><div id="svc"></div></section>
+<section id="events"><h2 class="rv" data-t="events"></h2><div class="gal" id="ev"></div></section>
+<section class="alt" id="conferences"><h2 class="rv" data-t="conf"></h2><p class="rv" data-t="confp" style="margin-bottom:30px"></p><div class="gal wide" id="co"></div></section>
+<section id="portfolio"><h2 class="rv" data-t="port"></h2><div class="gal" id="po"></div></section>
+<section class="alt" id="contact"><h2 class="rv" data-t="talk"></h2><p data-t="place"></p><div class="links"><a class="btn fill" data-wa>WhatsApp <bdi dir="ltr">0771 269 2366</bdi></a><a class="btn" id="ig" target="_blank" rel="noopener">Instagram kaf_pro1</a><a class="btn" id="tel" dir="ltr"></a><a class="btn" id="map" target="_blank" rel="noopener" data-t="map"></a></div></section>
+</main><footer data-t="foot"></footer>
+<dialog><button id="x" data-t="close"></button><div id="box"></div></dialog>
+<script>
+// ===== عدّل من هنا / EDIT HERE =====
+const CFG={
+ whatsapp:"9647712692366", phone:"07840777000",
+ instagram:"https://instagram.com/kaf_pro1",
+ map:"https://maps.app.goo.gl/FCJ4t1hREF1Fb7nY9",
+ heroVideo:"", // رابط ملف mp4 مباشر (مو يوتيوب)
+ // [رابط يوتيوب, عنوان عربي, English title]
+ events:[["https://youtu.be/aqz-KE-bpKQ","حفلات التخرج","Graduation parties"],["https://youtu.be/aqz-KE-bpKQ","تخرج الكليات","College graduations"],["https://youtu.be/aqz-KE-bpKQ","الافتتاحات","Openings"]],
+ conferences:[["https://youtu.be/aqz-KE-bpKQ","تغطية المؤتمرات","Conference coverage"],["https://youtu.be/aqz-KE-bpKQ","البث متعدد الكاميرات","Multi-camera live"],["https://youtu.be/aqz-KE-bpKQ","الندوات","Seminars"]],
+ // [صورة, عنوان, Title] بدّل الصور برابط أو اسم ملف
+ portfolio:[["camera.jpg","التصوير والإخراج","Filming & direction"],["writing.jpg","كتابة المحتوى","Content writing"],["identity.jpg","الهوية البصرية","Visual identity"]]
+};
+const TXT={ // [عربي, English]
+ home:["الرئيسية","Home"],about:["من نحن","About"],services:["خدماتنا","Services"],events:["المناسبات","Events"],conf:["المؤتمرات","Conferences"],port:["أعمالنا","Portfolio"],contact:["تواصل","Contact"],
+ wa:["واتساب","WhatsApp"],h1:["نحن صُنّاع","We make"],h2:["الحدث","the event"],lead:["كاف للإنتاج والتصوير: نصنع الصورة، ونوثّق اللحظة، ونحوّل الأفكار إلى واقع.","KAF Production & Photography: we create the image, capture the moment and turn ideas into reality."],
+ book:["احجز مناسبتك","Book your event"],work:["شاهد أعمالنا","Watch our work"],
+ intro:["نؤمن بأن الصورة الاحترافية تصنع الفرق، وأن لكل قصة لحظة تستحق أن تُروى بأفضل صورة. نقدم حلولاً متكاملة في الإنتاج الإعلامي والتصوير المرئي بفريق متخصص، وفق أحدث التقنيات والمعايير المهنية.","A professional image makes the difference, and every story has a moment worth telling. Our specialized team delivers complete media production to current technical and professional standards."],
+ mission:["رسالتنا تحويل الأفكار إلى أعمال مرئية مؤثرة، وتقديم خدمات إعلامية متكاملة تلبي تطلعات عملائنا وتعكس هويتهم بأفضل صورة.","Our mission is to turn ideas into impactful visual work that meets our clients’ ambitions and reflects their identity."],
+ confp:["تغطية توصل مؤتمركم إلى الجمهور أينما كان.","Coverage that brings your conference to audiences anywhere."],
+ talk:["خلّينا نصنع الحدث","Let’s make it happen"],place:["البصرة، الجزائر","Al-Jazayir, Basra"],map:["الموقع على الخريطة","Find us on the map"],close:["إغلاق ✕","Close ✕"],foot:["© كاف للإنتاج والتصوير","© KAF Production & Photography"]};
+const SVC=[
+ ["التصوير الفوتوغرافي","Photography","الفعاليات والمؤتمرات والمعارض والتصوير التجاري.","Events, conferences, exhibitions and commercial work.","M3 7h4l2-3h6l2 3h4v13H3zM12 10a3.5 3.5 0 1 0 .1 0"],
+ ["التصوير الفيديوي","Videography","الأفلام الترويجية والتوثيقية والقصيرة والتقارير.","Promos, documentaries, short films and reports.","M3 6h12v12H3zM15 10l6-3v10l-6-3"],
+ ["الإخراج الفني والإعلامي","Art & Media Direction","الرؤية الإخراجية وإدارة التصوير والإنتاج.","Directorial vision and production management.","M3 9h18v11H3zM3 9l1-5 17 3"],
+ ["البث المباشر","Live Streaming","بث متعدد الكاميرات عبر المنصات الرقمية.","Multi-camera streaming to digital platforms.","M12 11v10M8 8a5 5 0 0 0 0 7M16 8a5 5 0 0 1 0 7M5 5a10 10 0 0 0 0 13M19 5a10 10 0 0 1 0 13"],
+ ["المونتاج والمعالجة","Editing & Post Production","تحرير وتصحيح ألوان وصوت ومؤثرات وعناوين.","Editing, color, audio, effects and titles.","M4 4l16 14M4 20L20 6M5 4a2 2 0 1 0 .1 0M5 17a2 2 0 1 0 .1 0"],
+ ["الإنتاج الإعلاني","Advertising Production","محتوى ترويجي للشركات والمؤسسات.","Promotional content for companies and institutions.","M3 10v5h4l11 5V4L7 10zM8 15l1 6"],
+ ["التغطية الإعلامية","Media Coverage","تغطيات ميدانية للأنشطة الرسمية والثقافية.","Field coverage of official and cultural activities.","M9 3h6v11H9zM5 11a7 7 0 0 0 14 0M12 18v3"]];
+// ===== نهاية التعديل =====
+const q=s=>document.querySelector(s),qa=s=>document.querySelectorAll(s),dlg=q('dialog'),box=q('#box');
+const yt=u=>(u.match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/)||[])[1];
+let L=0;try{L=+localStorage.getItem('kafLang')||0}catch(e){}
+q('nav').innerHTML=['home','about','services','events','conf','port','contact'].map(k=>`<a href="#${k=='conf'?'conferences':k=='port'?'portfolio':k}" data-t="${k}"></a>`).join('');
+function render(){
+ document.documentElement.lang=L?'en':'ar';document.documentElement.dir=L?'ltr':'rtl';
+ q('#svc').innerHTML=SVC.map((s,n)=>`<article class="svc"><span class="num">0${n+1}</span><h3>${s[L]}</h3><p>${s[2+L]}</p><svg viewBox="0 0 24 24"><path d="${s[4]}"/></svg></article>`).join('');
+ [['ev','events','events'],['co','conferences','conf']].forEach(([id,k,c])=>q('#'+id).innerHTML=CFG[k].map((v,n)=>`<button class="tile rv" data-k="${k}" data-n="${n}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${yt(v[0])}/hqdefault.jpg" onerror="this.remove()"><i>▶</i><span><small>${TXT[c][L]}</small>${v[1+L]}</span></button>`).join(''));
+ q('#po').innerHTML=CFG.portfolio.map((v,n)=>`<button class="tile rv" data-k="portfolio" data-n="${n}"><img loading="lazy" alt="${v[1+L]}" src="${v[0]}" onerror="this.remove()"><span>${v[1+L]}</span></button>`).join('');
+ qa('[data-t]').forEach(e=>e.textContent=TXT[e.dataset.t][L]);q('#lang').textContent=L?'ع':'EN';
+ qa('.rv').forEach(e=>io?io.observe(e):0);
+}
+const io='IntersectionObserver'in window?new IntersectionObserver(a=>a.forEach(x=>x.isIntersecting&&x.target.classList.add('in'))):null;
+if(io)document.documentElement.classList.add('js');
+render();
+q('#lang').onclick=()=>{L=1-L;try{localStorage.setItem('kafLang',L)}catch(e){}render()};
+qa('[data-wa]').forEach(a=>{a.href='https://wa.me/'+CFG.whatsapp;a.target='_blank';a.rel='noopener'});
+q('#ig').href=CFG.instagram;q('#map').href=CFG.map;q('#tel').href='tel:'+CFG.phone;q('#tel').textContent=CFG.phone;
+q('.bg').innerHTML=CFG.heroVideo?`<video src="${CFG.heroVideo}" poster="${CFG.portfolio[0][0]}" autoplay muted loop playsinline></video>`:`<img alt="" src="${CFG.portfolio[0][0]}">`;
+const menu=on=>{q('header').classList.toggle('open',on);q('#menu').textContent=on?'✕':'☰';q('#menu').setAttribute('aria-expanded',on)};
+q('#menu').onclick=()=>menu(!q('header').classList.contains('open'));q('nav').onclick=()=>menu(false);
+document.addEventListener('keydown',e=>e.key=='Escape'&&menu(false));
+document.addEventListener('click',e=>{const t=e.target.closest('.tile');if(!t)return;const v=CFG[t.dataset.k][t.dataset.n];
+ if(t.dataset.k=='portfolio')box.innerHTML=`<img alt="" src="${v[0]}">`;
+ else if(location.protocol.startsWith('http'))box.innerHTML=`<iframe src="https://www.youtube.com/embed/${yt(v[0])}?autoplay=1" allow="autoplay;fullscreen;encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="video"></iframe>`;
+ else return window.open(v[0],'_blank');
+ dlg.showModal()});
+q('#x').onclick=()=>dlg.close();dlg.onclose=()=>box.innerHTML='';dlg.onclick=e=>e.target==dlg&&dlg.close();
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches||(navigator.hardwareConcurrency||8)<4;
+addEventListener('scroll',()=>{q('header').classList.toggle('s',scrollY>30);if(!calm&&scrollY<innerHeight)q('.bg').style.translate=`0 ${scrollY*.25}px`;
+ let id='home';qa('main section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight/2)id=s.id});qa('nav a').forEach(a=>a.classList.toggle('on',a.hash=='#'+id))},{passive:true});
+if(!calm&&matchMedia('(pointer:fine)').matches){addEventListener('mousemove',e=>{q('#cur').style.left=e.clientX+'px';q('#cur').style.top=e.clientY+'px'});
+ qa('.btn').forEach(b=>{b.onmousemove=e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.x-r.width/2)*.2}px,${(e.clientY-r.y-r.height/2)*.3}px)`};b.onmouseleave=()=>b.style.transform=''})}else q('#cur').remove();
+</script></body></html>
